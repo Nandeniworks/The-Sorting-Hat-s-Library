@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Sorting Hat's Library</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Crimson Text"', 'serif'],
+              display: ['"Cinzel"', 'serif'],
+              fancy: ['"Playfair Display"', 'serif'],
+            },
+            colors: {
+              parchment: {
+                100: '#fdfbf7',
+                200: '#f5f1e6',
+                300: '#e6dfc8',
+                400: '#d1c4a0',
+                800: '#5c5236',
+                900: '#3e3621',
+              },
+              gryffindor: {
+                red: '#740001',
+                gold: '#D3A625',
+              },
+              slytherin: {
+                green: '#1A472A',
+                silver: '#AAAAAA',
+              },
+              ravenclaw: {
+                blue: '#0E1A40',
+                bronze: '#946B2D',
+              },
+              hufflepuff: {
+                yellow: '#ECB939',
+                black: '#372E29',
+              },
+              dark: {
+                bg: '#1a1818',
+                surface: '#2c2626',
+              }
+            },
+            backgroundImage: {
+              'paper-texture': "url('https://www.transparenttextures.com/patterns/aged-paper.png')",
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'flicker': 'flicker 3s linear infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              flicker: {
+                '0%, 100%': { opacity: '1' },
+                '50%': { opacity: '0.8' },
+                '25%, 75%': { opacity: '0.9' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for that ancient feel */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #2c2626; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #5c5236; 
+        border: 1px solid #3e3621;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #740001; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "firebase/app": "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js",
+    "firebase/auth": "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.6.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-dark-bg text-parchment-200 font-serif antialiased min-h-screen overflow-y-auto selection:bg-gryffindor-red selection:text-white">
+    <div id="root"></div>
+  </body>
+</html>

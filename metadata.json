@@ -1,0 +1,7 @@
+{
+  "name": "The Sorting Hat's Library",
+  "description": "A Dark Academia themed book recommender powered by the Sorting Hat.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
